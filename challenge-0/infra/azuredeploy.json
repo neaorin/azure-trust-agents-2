@@ -95,6 +95,7 @@
         "type": "SystemAssigned"
       },
       "properties": {
+        "disableLocalAuth": false,
         "consistencyPolicy": {
           "defaultConsistencyLevel": "Session"
         },
